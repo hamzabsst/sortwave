@@ -1,5 +1,7 @@
 # Sortwave
 
+**[Try the live demo](https://sortwave-seven.vercel.app)**
+
 A React playground for exploring how sorting algorithms behave on the same data. Step through a run, rewind to a swap, or compare two algorithms side by side.
 
 ## Try it
